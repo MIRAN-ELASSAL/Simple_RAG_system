@@ -1,0 +1,13 @@
+My name is Miran ElAssal.I am a 22-yearsp old female. I am a computer and communications engineer student at Faculty of Engineering Alexandria University with a strong interest in artificial intelligence and machine learning. I am also currently working on deep learning and NLP projects.
+
+Skills:
+Python, Java, MATLAB, Deep Learning, Machine Learning, NLP, C , LangChain, PyTorch, Streamlit.
+
+Projects:
+- Built a Reliable UDP protocol simulation.
+- Implemented K-Means clustering from scratch.
+- Developed an Arabic lyrics analysis deep learning model.
+- Built a RAG-based QA system using LangChain.
+
+My goal is to specialize in AI systems and build scalable intelligent applications. I am currently an NLP intern at Cellula Technologies.
+I am perfectionist. I am also sociable, loyal and have great leadership skills. I was born on 14 October so, I am a Libra and my favorite colors are purple and blue.

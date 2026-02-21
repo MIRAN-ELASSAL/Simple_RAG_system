@@ -1,0 +1,11 @@
+[project]
+name = "pythonproject3"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "python-dotenv>=1.2.1",
+    "vectorstores>=0.1.2.dev50",
+]
